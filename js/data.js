@@ -62,7 +62,7 @@ const SITE = {
       facebook: "",
       instagram: "",
       cover: "images/south/areal.jpeg",
-      photos: ["", ""],
+      photos: ["images/south/interior.jpg", "images/south/outside.jpg"],
     },
     {
       id: "english",
