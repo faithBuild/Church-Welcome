@@ -1,0 +1,602 @@
+:root {
+  --navy: #1c3049;
+  --gold: #d9b77a;
+  --cream: #f8f5ef;
+  --ink: #263443;
+  --muted: #586475;
+  --line: #e6e0d6;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+  line-height: 1.55;
+}
+button,
+a {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: inherit;
+}
+.container {
+  width: min(1050px, calc(100% - 36px));
+  margin: auto;
+}
+.top {
+  background: var(--navy);
+  color: white;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  gap: 12px;
+}
+.brand {
+  font-family: Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+/* .brand-mark img {
+        display: grid;
+        place-items: center;
+        width: 39px;
+        height: 39px;
+        border: 1px solid var(--gold);
+        border-radius: 50%;
+        color: var(--gold);
+        font-size: 24px;
+      } */
+/* This is for adding a white background behind the logo */
+.brand-mark img {
+  display: block;
+  width: 39px;
+  height: 39px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  background-color: white;
+  object-fit: contain;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.lang {
+  display: flex;
+  border: 1px solid #8996a8;
+  border-radius: 100px;
+  padding: 3px;
+}
+.lang button {
+  border: 0;
+  background: transparent;
+  color: white;
+  padding: 6px 13px;
+  border-radius: 100px;
+  font-weight: 700;
+}
+.lang button.active {
+  background: var(--gold);
+  color: var(--navy);
+}
+.hero {
+  text-align: center;
+  padding: 78px 0 90px;
+  background: radial-gradient(
+    ellipse at top right,
+    #344e6a 0%,
+    transparent 54%
+  );
+}
+.eyebrow {
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.78rem;
+  font-weight: 750;
+}
+.hero h1 {
+  font:
+    normal clamp(2.5rem, 7vw, 4.5rem)/1.12 Georgia,
+    serif;
+  max-width: 780px;
+  margin: 18px auto;
+}
+.hero p {
+  max-width: 620px;
+  margin: 0 auto 30px;
+  color: #e5e8ec;
+  font-size: 1.08rem;
+}
+.hero a,
+.directions {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 100px;
+  font-weight: 750;
+}
+.intro {
+  text-align: center;
+  padding: 65px 0 28px;
+}
+.intro h2 {
+  font:
+    normal clamp(2rem, 5vw, 2.8rem) Georgia,
+    serif;
+  margin: 8px 0;
+}
+.intro p {
+  color: var(--muted);
+  margin: 0;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  padding: 15px 0 75px;
+  align-items: start;
+}
+.card {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px #1c30490c;
+}
+.photo {
+  height: 220px;
+  background: linear-gradient(140deg, #6e8090, #293e51);
+  display: grid;
+  place-items: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+}
+.photo .placeholder {
+  font-size: 3.2rem;
+  opacity: 0.8;
+}
+.card-body {
+  padding: 26px;
+}
+.card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 12px;
+}
+.card h3 {
+  font:
+    normal 1.65rem Georgia,
+    serif;
+  margin: 0;
+}
+.chip {
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  background: #f4e9d5;
+  color: #79592d;
+  border-radius: 20px;
+  padding: 5px 10px;
+  white-space: nowrap;
+  font-weight: 700;
+}
+.service-note {
+  color: var(--muted);
+  font-size: 0.93rem;
+  margin: 6px 0 24px;
+}
+.detail {
+  display: flex;
+  gap: 12px;
+  align-items: start;
+  margin: 14px 0;
+}
+.detail .symbol {
+  color: #a17c40;
+  font-size: 1.1rem;
+  min-width: 22px;
+}
+.detail strong {
+  display: block;
+  font-size: 0.85rem;
+}
+.detail span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.93rem;
+  white-space: pre-line;
+}
+.expand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: 24px;
+  border: 0;
+  background: var(--navy);
+  color: white;
+  border-radius: 11px;
+  padding: 13px;
+  font-weight: 700;
+}
+.expand:hover {
+  background: #2c4967;
+}
+.more {
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+  padding-top: 22px;
+}
+.more[hidden] {
+  display: none;
+}
+.more h4 {
+  margin: 0 0 12px;
+  font-size: 1rem;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 9px;
+  margin-bottom: 22px;
+}
+.gallery .shot {
+  aspect-ratio: 4/3;
+  background: #e8e3db;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  color: #777;
+  overflow: hidden;
+  font-size: 0.82rem;
+  text-align: center;
+}
+.shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.links {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+  margin: 12px 0 22px;
+}
+.links a {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-decoration: none;
+  padding: 9px 12px;
+  font-weight: 650;
+  font-size: 0.9rem;
+}
+.links a:hover {
+  background: var(--cream);
+}
+.directions {
+  border-radius: 10px;
+  width: 100%;
+  text-align: center;
+}
+.footer {
+  background: var(--navy);
+  color: #dce2e8;
+  text-align: center;
+  padding: 28px 16px;
+  font-size: 0.88rem;
+}
+.footer strong {
+  color: white;
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #d9b77a;
+  outline-offset: 3px;
+}
+@media (max-width: 700px) {
+  .cards {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin: auto;
+  }
+  .hero {
+    padding: 62px 0 70px;
+  }
+  .photo {
+    height: 200px;
+  }
+  .card-body {
+    padding: 21px;
+  }
+  .nav {
+    padding: 14px 0;
+  }
+  .brand {
+    font-size: 1.1rem;
+  }
+}
+/* Address and navigation */
+.address-section {
+  margin-bottom: 12px;
+}
+
+.map-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+  margin-left: 28px;
+}
+
+.map-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 10px 14px;
+
+  border: 1px solid #ddd;
+  border-radius: 9px;
+
+  background: #fff;
+  color: #1c3049;
+
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: all 0.2s ease;
+}
+
+.map-button:hover {
+  background: #f8f5ef;
+  border-color: #d9b77a;
+  transform: translateY(-2px);
+}
+
+.map-button:focus-visible {
+  outline: 2px solid #1c3049;
+  outline-offset: 3px;
+}
+
+@media (max-width: 400px) {
+  .map-buttons {
+    margin-left: 0;
+  }
+
+  .map-button {
+    flex: 1;
+  }
+}
+/* End of address and navigation section */
+
+/* Collapsible congregation card sections */
+
+.info-section {
+  border: 1px solid #e5e1da;
+  border-radius: 11px;
+  background: #fff;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.info-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 15px;
+  cursor: pointer;
+  list-style: none;
+  color: #1c3049;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.info-summary::-webkit-details-marker {
+  display: none;
+}
+
+.info-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.info-icon {
+  color: #b18b4b;
+  font-size: 20px;
+  width: 23px;
+  text-align: center;
+}
+
+.info-chevron {
+  color: #98743f;
+  font-size: 22px;
+  transition: transform 0.2s ease;
+}
+
+.info-section[open] .info-chevron {
+  transform: rotate(180deg);
+}
+
+.info-summary:hover {
+  background: #f8f5ef;
+}
+
+.info-summary:focus-visible {
+  outline: 2px solid #1c3049;
+  outline-offset: -3px;
+}
+
+.info-content {
+  padding: 0 15px 15px;
+  border-top: 1px solid #f0ede7;
+}
+
+.address-text,
+.schedule-text {
+  margin: 13px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.info-content .map-buttons {
+  margin-left: 0;
+}
+
+/* Meeting schedule */
+
+.schedule-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: #f8f5ef;
+  border-radius: 9px;
+  padding: 12px;
+  margin-top: 10px;
+}
+
+.schedule-title {
+  color: #1c3049;
+  font-size: 14px;
+}
+
+.schedule-days {
+  color: #686868;
+  font-size: 12px;
+}
+
+.schedule-time {
+  color: #1c3049;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* Expanded gallery and social links */
+
+.gallery-panel .gallery,
+.social-panel .links {
+  margin-top: 13px;
+}
+
+.service-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.service-row + .service-row {
+  border-top: 1px solid #e7e0d5;
+}
+
+.service-day {
+  color: #686868;
+  font-size: 13px;
+}
+
+.service-time {
+  color: #1c3049;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: right;
+}
+
+
+/* Mobile adjustments */
+
+@media (max-width: 480px) {
+  .info-summary {
+    padding: 13px;
+  }
+
+  .info-content {
+    padding: 0 12px 13px;
+  }
+
+  .map-buttons {
+    gap: 8px;
+  }
+
+  .map-button {
+    flex: 1;
+    padding: 10px 8px;
+    font-size: 12px;
+  }
+}
+
+.information-panel[hidden] {
+  display: none !important;
+}
+
+.information-panel {
+  margin-top: 12px;
+}
+
+/* Mobile layout safeguards */
+
+/* img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card,
+.card-body,
+.information-panel {
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .map-buttons {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .map-button {
+    min-width: 0;
+    flex: 1 1 120px;
+  }
+
+  .schedule-time {
+    overflow-wrap: anywhere;
+  }
+} */

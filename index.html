@@ -1,45 +1,61 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1c3049">
-<meta name="description" content="Discover our two church locations, worship schedules and community.">
-<title>Welcome | Our Church</title>
-<style>
-:root{--navy:#1c3049;--gold:#d9b77a;--cream:#f8f5ef;--ink:#263443;--muted:#586475;--line:#e6e0d6}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}button,a{font:inherit}button{cursor:pointer}a{color:inherit}.container{width:min(1050px,calc(100% - 36px));margin:auto}.top{background:var(--navy);color:white}.nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;gap:12px}.brand{font-family:Georgia,serif;font-size:1.3rem;font-weight:bold;display:flex;align-items:center;gap:12px}.brand-mark{display:grid;place-items:center;width:39px;height:39px;border:1px solid var(--gold);border-radius:50%;color:var(--gold);font-size:24px}.lang{display:flex;border:1px solid #8996a8;border-radius:100px;padding:3px}.lang button{border:0;background:transparent;color:white;padding:6px 13px;border-radius:100px;font-weight:700}.lang button.active{background:var(--gold);color:var(--navy)}.hero{text-align:center;padding:78px 0 90px;background:radial-gradient(ellipse at top right,#344e6a 0%,transparent 54%)}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.2em;font-size:.78rem;font-weight:750}.hero h1{font:normal clamp(2.5rem,7vw,4.5rem)/1.12 Georgia,serif;max-width:780px;margin:18px auto}.hero p{max-width:620px;margin:0 auto 30px;color:#e5e8ec;font-size:1.08rem}.hero a,.directions{display:inline-block;background:var(--gold);color:var(--navy);text-decoration:none;padding:12px 24px;border-radius:100px;font-weight:750}.intro{text-align:center;padding:65px 0 28px}.intro h2{font:normal clamp(2rem,5vw,2.8rem) Georgia,serif;margin:8px 0}.intro p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:15px 0 75px;align-items:start}.card{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 12px 30px #1c30490c}.photo{height:220px;background:linear-gradient(140deg,#6e8090,#293e51);display:grid;place-items:center;color:white;position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo .placeholder{font-size:3.2rem;opacity:.8}.card-body{padding:26px}.card-heading{display:flex;justify-content:space-between;align-items:start;gap:12px}.card h3{font:normal 1.65rem Georgia,serif;margin:0}.chip{font-size:.72rem;letter-spacing:.05em;background:#f4e9d5;color:#79592d;border-radius:20px;padding:5px 10px;white-space:nowrap;font-weight:700}.service-note{color:var(--muted);font-size:.93rem;margin:6px 0 24px}.detail{display:flex;gap:12px;align-items:start;margin:14px 0}.detail .symbol{color:#a17c40;font-size:1.1rem;min-width:22px}.detail strong{display:block;font-size:.85rem}.detail span{display:block;color:var(--muted);font-size:.93rem;white-space:pre-line}.expand{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin-top:24px;border:0;background:var(--navy);color:white;border-radius:11px;padding:13px;font-weight:700}.expand:hover{background:#2c4967}.more{border-top:1px solid var(--line);margin-top:24px;padding-top:22px}.more[hidden]{display:none}.more h4{margin:0 0 12px;font-size:1rem}.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin-bottom:22px}.gallery .shot{aspect-ratio:4/3;background:#e8e3db;border-radius:9px;display:grid;place-items:center;color:#777;overflow:hidden;font-size:.82rem;text-align:center}.shot img{width:100%;height:100%;object-fit:cover}.links{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0 22px}.links a{border:1px solid var(--line);border-radius:10px;text-decoration:none;padding:9px 12px;font-weight:650;font-size:.9rem}.links a:hover{background:var(--cream)}.directions{border-radius:10px;width:100%;text-align:center}.footer{background:var(--navy);color:#dce2e8;text-align:center;padding:28px 16px;font-size:.88rem}.footer strong{color:white}button:focus-visible,a:focus-visible{outline:3px solid #d9b77a;outline-offset:3px}@media(max-width:700px){.cards{grid-template-columns:1fr;max-width:520px;margin:auto}.hero{padding:62px 0 70px}.photo{height:200px}.card-body{padding:21px}.nav{padding:14px 0}.brand{font-size:1.1rem}}
-</style>
-</head>
-<body>
-<header class="top"><div class="container nav"><div class="brand"><span class="brand-mark">✝</span><span id="brand">Our Church</span></div><div class="lang" role="group" aria-label="Website language"><button id="enBtn" type="button" aria-pressed="true">EN</button><button id="esBtn" type="button" aria-pressed="false">ES</button></div></div>
-<section class="hero container"><div class="eyebrow" data-i18n="eyebrow">YOU ARE WELCOME HERE</div><h1 data-i18n="headline">Two Locations. One Community.</h1><p data-i18n="intro">Discover our congregations, explore our meeting times, and find a place to worship with us.</p><a href="#locations" data-i18n="find">Explore Our Locations</a></section></header>
-<main><section id="locations" class="container"><div class="intro"><div class="eyebrow" style="color:#98743f" data-i18n="visit">VISIT US</div><h2 data-i18n="ourLocations">Our Locations</h2><p data-i18n="choose">Explore either location in your preferred website language.</p></div><div class="cards" id="cards"></div></section></main>
-<footer class="footer"><strong id="footerName">Our Church</strong><div data-i18n="footer">We look forward to welcoming you.</div></footer>
-<script>
-// EDIT THIS SECTION with your real information. Use full https:// links.
-const SITE = {
-  name: 'Our Church',
-  locations: [
-    { id:'english', serviceLanguage:'English', name:'English Congregation', address:'Address coming soon', schedule:'Sunday — Time coming soon', maps:'', facebook:'', instagram:'', cover:'', photos:['',''] },
-    { id:'spanish', serviceLanguage:'Español', name:'Congregación en Español', address:'Dirección próximamente', schedule:'Domingo — Horario próximamente', maps:'', facebook:'', instagram:'', cover:'', photos:['',''] }
-  ]
-};
-// To translate location names, addresses, or schedules separately, replace strings
-// above with objects like {en:'Sunday 10 AM',es:'Domingo 10 a. m.'}.
-const TRANSLATIONS = {
- en:{eyebrow:'YOU ARE WELCOME HERE',headline:'Two Locations. One Community.',intro:'Discover our congregations, explore our meeting times, and find a place to worship with us.',find:'Explore Our Locations',visit:'VISIT US',ourLocations:'Our Locations',choose:'Explore either location in your preferred website language.',service:'Worship language',address:'Address',schedule:'Meeting times',explore:'Explore location',less:'Show less',gallery:'Photo gallery',social:'Stay connected',directions:'Get Directions',footer:'We look forward to welcoming you.',photo:'Photo coming soon',english:'English-speaking congregation',spanish:'Spanish-speaking congregation'},
- es:{eyebrow:'USTED ES BIENVENIDO AQUÍ',headline:'Dos Localidades. Una Comunidad.',intro:'Conozca nuestras congregaciones, nuestros horarios de reunión y encuentre un lugar para adorar con nosotros.',find:'Conozca Nuestras Localidades',visit:'VISÍTENOS',ourLocations:'Nuestras Localidades',choose:'Conozca ambas localidades en el idioma que prefiera.',service:'Idioma del culto',address:'Dirección',schedule:'Horarios de reunión',explore:'Conocer localidad',less:'Ver menos',gallery:'Galería de fotos',social:'Manténgase en contacto',directions:'Cómo llegar',footer:'Esperamos darle la bienvenida.',photo:'Foto próximamente',english:'Congregación de habla inglesa',spanish:'Congregación de habla española'}
-};
-const params=new URLSearchParams(location.search);
-let lang=params.get('lang')==='es'?'es':params.get('lang')==='en'?'en':(localStorage.getItem('church-lang')||((navigator.language||'en').toLowerCase().startsWith('es')?'es':'en'));
-if(!['en','es'].includes(lang))lang='en';
-const expanded=new Set();
-function localized(v){return typeof v==='object'&&v!==null&&!Array.isArray(v)?(v[lang]||v.en||''):v||''}
-function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
-function link(label,url,cls){if(!url)return null;const a=el('a',cls,label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
-function detail(icon,label,value){const d=el('div','detail');d.append(el('div','symbol',icon));const b=el('div');b.append(el('strong','',label),el('span','',localized(value)));d.append(b);return d}
-function render(){const t=TRANSLATIONS[lang];document.documentElement.lang=lang;document.title=SITE.name+' | '+(lang==='en'?'Welcome':'Bienvenidos');document.querySelectorAll('[data-i18n]').forEach(n=>n.textContent=t[n.dataset.i18n]);document.getElementById('brand').textContent=SITE.name;document.getElementById('footerName').textContent=SITE.name;for(const l of ['en','es']){const b=document.getElementById(l+'Btn');b.classList.toggle('active',lang===l);b.setAttribute('aria-pressed',String(lang===l))}const cards=document.getElementById('cards');cards.replaceChildren();SITE.locations.forEach(loc=>{const card=el('article','card');const cover=el('div','photo');if(loc.cover){const img=el('img');img.src=loc.cover;img.alt=localized(loc.name);cover.append(img)}else cover.append(el('div','placeholder','✝'));card.append(cover);const body=el('div','card-body');const head=el('div','card-heading');const title=el('h3','',localized(loc.name)||t[loc.id]);head.append(title,el('span','chip',loc.serviceLanguage));body.append(head,el('p','service-note',t.service+': '+loc.serviceLanguage));body.append(detail('⌖',t.address,loc.address),detail('◷',t.schedule,loc.schedule));const button=el('button','expand',expanded.has(loc.id)?t.less:t.explore);button.type='button';button.setAttribute('aria-expanded',String(expanded.has(loc.id)));button.setAttribute('aria-controls','details-'+loc.id);button.addEventListener('click',()=>{expanded.has(loc.id)?expanded.delete(loc.id):expanded.add(loc.id);render()});body.append(button);const more=el('div','more');more.id='details-'+loc.id;more.hidden=!expanded.has(loc.id);more.append(el('h4','',t.gallery));const gallery=el('div','gallery');(loc.photos||[]).forEach((p,i)=>{const shot=el('div','shot');if(p){const img=el('img');img.src=p;img.alt=localized(loc.name)+' photo '+(i+1);img.loading='lazy';shot.append(img)}else shot.textContent=t.photo;gallery.append(shot)});more.append(gallery,el('h4','',t.social));const socials=el('div','links');for(const [name,url] of [['Facebook',loc.facebook],['Instagram',loc.instagram]]){const a=link(name,url);if(a)socials.append(a)}if(!socials.children.length)socials.append(el('span','service-note',lang==='en'?'Social links coming soon':'Enlaces próximamente'));more.append(socials);const directions=link(t.directions,loc.maps,'directions');if(directions)more.append(directions);body.append(more);card.append(body);cards.append(card)})}
-function setLanguage(next){lang=next;localStorage.setItem('church-lang',lang);const u=new URL(location.href);u.searchParams.set('lang',lang);history.replaceState(null,'',u);render()}
-document.getElementById('enBtn').addEventListener('click',()=>setLanguage('en'));
-document.getElementById('esBtn').addEventListener('click',()=>setLanguage('es'));
-render();
-</script>
-</body></html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="theme-color" content="#1c3049" />
+    <meta
+      name="description"
+      content="Discover our two church locations, worship schedules and community."
+    />
+    <title>Welcome | The Light Of The World</title>
+    <!-- <link rel="stylesheet" href="css/style.css"> -->
+    <link rel="stylesheet" href="css/style.css?v=4">
+    
+  </head>
+  <body>
+    <header class="top">
+      <div class="container nav">
+        <div class="brand">
+          <span class="brand-mark">
+            <img src="images/icons/Flame.png" alt="The Light Of The World Logo">
+          </span><span id="brand">The Light Of The World</span>
+        </div>
+        <div class="lang" role="group" aria-label="Website language">
+          <button id="enBtn" type="button" aria-pressed="true">EN</button
+          ><button id="esBtn" type="button" aria-pressed="false">ES</button>
+        </div>
+      </div>
+      <section class="hero container">
+        <div class="eyebrow" data-i18n="eyebrow">YOU ARE WELCOME HERE</div>
+        <h1 data-i18n="headline">Two Locations. One Community.</h1>
+        <p data-i18n="intro">
+          Discover our congregations, explore our meeting times, and find a
+          place to worship with us.
+        </p>
+        <a href="#locations" data-i18n="find">Explore Our Locations</a>
+      </section>
+    </header>
+    <main>
+      <section id="locations" class="container">
+        <div class="intro">
+          <div class="eyebrow" style="color: #98743f" data-i18n="visit">
+            VISIT US
+          </div>
+          <h2 data-i18n="ourLocations">Our Locations</h2>
+          <p data-i18n="choose">
+            Explore either location in your preferred language.
+          </p>
+        </div>
+        <div class="cards" id="cards"></div>
+      </section>
+    </main>
+    <footer class="footer">
+      <strong id="footerName">The Light Of The World</strong>
+      <div data-i18n="footer">We look forward to welcoming you.</div>
+    </footer>
+    
+    <script src="js/data.js?v=1"></script>
+    <script src="js/app.js?v=3"></script>
+  </body>
+</html>
